@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="72dp"
+    android:orientation="horizontal"
+    android:padding="10dp"
+    android:background="@drawable/bg_row">
+
+    <TextView
+        android:id="@+id/tvFolio"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:gravity="center_vertical|center_horizontal"
+        android:textColor="@color/text_dark"
+        android:textSize="14sp"
+        android:singleLine="true"
+        android:paddingStart="2dp"
+        android:paddingEnd="2dp"
+        android:ellipsize="end"/>
+
+    <TextView
+        android:id="@+id/tvFecha"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="2"
+        android:gravity="center_vertical"
+        android:textColor="@color/text_dark"
+        android:textSize="13sp"
+        android:singleLine="true"
+        android:ellipsize="end"
+        android:paddingStart="2dp"
+        android:paddingEnd="2dp" />
+
+    <TextView
+        android:id="@+id/tvHoraIni"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="2"
+        android:gravity="center_vertical"
+        android:textColor="@color/text_dark"
+        android:textSize="13sp"
+        android:paddingStart="2dp"
+        android:paddingEnd="2dp"
+        android:singleLine="true"
+        android:ellipsize="end"/>
+
+    <TextView
+        android:id="@+id/tvHoraFin"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="2"
+        android:gravity="center_vertical"
+        android:textColor="@color/text_dark"
+        android:textSize="13sp"
+        android:singleLine="true"
+        android:paddingStart="2dp"
+        android:paddingEnd="2dp"
+        android:ellipsize="end"/>
+
+    <TextView
+        android:id="@+id/tvSala"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="2"
+        android:gravity="center_vertical"
+        android:textColor="@color/text_dark"
+        android:textSize="13sp"
+        android:singleLine="true"
+        android:ellipsize="end"
+        android:paddingEnd="8dp"
+        android:paddingStart="6dp"/>
+</LinearLayout>

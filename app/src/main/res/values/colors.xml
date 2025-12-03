@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="coffee_light">#A1887F</color>
+    <color name="background_dark">#0f0f0f</color>
+    <color name="accent_red">#8B1E2D</color>
+    <color name="accent_red_light">#F9EEF0</color>
+    <color name="accent_border">#E9D6D8</color>
+    <color name="text_dark">#1F2933</color>
+    <color name="text_light">#FFFFFF</color>
+    <color name="background_light">#FBFAFB</color>
+    <color name="bullet_red">#992433</color>
+    <color name="burgundy">#8B2430</color>
+    <color name="text_secondary">#8A8A8A</color>
+    <color name="pager_disabled">#D3D3D3</color>
+    <color name="header_blue">#0B3B5A</color>
+    <color name="primary_red">#C21807</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="hint">#777777</color>
+</resources>
